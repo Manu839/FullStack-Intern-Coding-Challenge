@@ -15,12 +15,29 @@ RateStore is a multi-role web platform where users can submit ratings and review
 ## 📸 Screenshots
 
 ### Application Dashboard
-> Add your dashboard screenshot below:
-![Dashboard Screenshot](./path-to-your-dashboard-screenshot.png)
+- Admin Role
+
+<img width="1905" height="861" alt="admin1" src="https://github.com/user-attachments/assets/5bc453dc-f6f6-4d9b-becd-1a98d4c6b3e3" />
+<img width="1918" height="937" alt="admin2" src="https://github.com/user-attachments/assets/2e565286-aca5-42c4-b663-2d14ca3472dd" />
+<img width="1912" height="957" alt="admin3" src="https://github.com/user-attachments/assets/7978a8bc-858b-4516-8bb2-45c4a2f4afe8" />
+<img width="1907" height="927" alt="admin4" src="https://github.com/user-attachments/assets/7da10443-72c4-48cc-ab24-556457dbda0b" />
+<img width="1908" height="945" alt="admin5" src="https://github.com/user-attachments/assets/c739635f-2511-4367-9cfb-94159ea34932" />
+
+- Store Owner
+
+<img width="1912" height="935" alt="storeowner" src="https://github.com/user-attachments/assets/80d4031f-97be-429d-91e1-7d406b404bae" />
+
+- User
+
+<img width="1917" height="962" alt="rating" src="https://github.com/user-attachments/assets/2672da90-6839-4ff1-a05e-c38683193888" />
+<img width="1912" height="932" alt="rating1" src="https://github.com/user-attachments/assets/24bf5a4f-45fb-49c8-8d79-1c67bbbbf08a" />
 
 ### User Registration & Role Selection
-> Add your registration screenshot below:
-![Registration Screenshot](./path-to-your-registration-screenshot.png)
+
+<img width="1893" height="922" alt="Signin" src="https://github.com/user-attachments/assets/0eeafe6f-c028-4c76-b16b-7ff4c6db1f8d" />
+
+<img width="1912" height="933" alt="Register" src="https://github.com/user-attachments/assets/dd24bcc1-d941-42e0-acda-abbafd96355a" />
+
 
 ## 💻 Tech Stack
 
